@@ -1,0 +1,19 @@
+#!/usr/bin/env ruby
+require 'rubygems'
+<<<<<<< HEAD
+require 'fileutils'
+
+# Add the library from the source tree to the front of the load path.
+# This allows ti to run without first installing a ticgit gem, which is
+# important when testing multiple branches of development.
+if File.exist? File.join('lib', 'ticgit-ng.rb')
+    $LOAD_PATH.unshift File.join(File.dirname(__FILE__), '..', 'lib')
+end
+require 'ticgit-ng'
+
+TicGitNG::CLI.execute
+=======
+#require 'ticgit'
+require File.dirname(__FILE__) + '/../lib/ticgit'
+TicGit::CLI.execute
+>>>>>>> 3c92a80db8053ce8624bb1d827c64ad0d43e05d0
